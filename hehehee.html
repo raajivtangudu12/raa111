@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Tan Tan">
+<title>Hillo</title>
+<script>
+	function displayHello(){
+	var msg;
+	msg=document.getElementById("message");
+	msg.outerHTML="<h1>Hello, mamammiyaaa! </h1>";
+	}
+	
+	function addNumbers(){
+	var result;
+	var a=10;
+	var b=20;
+	result=document.getElementById("message");
+	result.outerHTML="<h1>Sum="+(a+b)+"</h1>";
+	}
+
+	function subNumbers(){
+	var result;
+	var a=456;
+	var b=25;
+	result=document.getElementById("message");
+	result.outerHTML="<h1>Subb="+(a-b)+"</h1>";
+	}
+	
+	function mulNumbers(){
+	var result;
+	var a=105;
+	var b=202;
+	result=document.getElementById("message");
+	result.outerHTML="<h1>Sum="+(a*b)+"</h1>";
+	}
+	
+	function divNumbers(){
+	var result;
+	var a=106;
+	var b=20;
+	result=document.getElementById("message");
+	result.outerHTML="<h1>Sum="+(a/b)+"</h1>";
+	}
+	var x=10;
+	document.write("var value: "+x+"<br>");
+	 
+	 let y=30;
+	 document.write("let value: "+y);
+
+</script>
+</head>
+<h3 id="message">
+Jaduu dekhna hai to click kro!!
+</h3>
+<input type="button" value="Dabao Mujhe!" onclick="displayHello();">
+<input type="button" value="Demnn bro add hoga ky??" onclick="addNumbers();">
+<input type="button" value="Demnn bro subb hoga ky??" onclick="subNumbers();">
+<input type="button" value="Demnn bro mul hoga ky??" onclick="mulNumbers();">
+<input type="button" value="Demnn bro div hoga ky??" onclick="divNumbers();">
+</body>
+</html>
